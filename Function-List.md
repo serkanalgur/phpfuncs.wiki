@@ -1,5 +1,5 @@
-* func Abs(n float64) float64
-* func Acos(n float64) float64
+* [func Abs(n float64) float64](https://github.com/serkanalgur/phpfuncs/wiki/Math-Abs)
+* [func Acos(n float64) float64](https://github.com/serkanalgur/phpfuncs/wiki/Math-Acos)
 * func Acosh(n float64) float64
 * func Array(v ...interface{}) []interface{}
 * func ArrayCountValues(v []interface{}) map[interface{}]uint
