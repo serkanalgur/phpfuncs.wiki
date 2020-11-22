@@ -10,3 +10,17 @@ Returns the absolute value of the number.
 
 ## Usage
 
+```go
+package main
+
+import (
+	"fmt"
+	"github.com/serkanalgur/phpfuncs"
+)
+
+func main() {
+	fmt.Println(phpfuncs.Abs(2))
+}
+
+// Expected Result is '2'
+```
