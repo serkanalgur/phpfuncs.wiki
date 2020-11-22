@@ -1,3 +1,3 @@
 - **Functions**
   - **Mathematical**
-    - [Abs](https://github.com/serkanalgur/phpfuncs/wiki/Math---Abs)
+    - [Abs](https://github.com/serkanalgur/phpfuncs/wiki/Math-Abs)
