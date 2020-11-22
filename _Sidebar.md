@@ -1,3 +1,4 @@
 - **Functions**
   - **Mathematical**
     - [Abs](https://github.com/serkanalgur/phpfuncs/wiki/Math-Abs)
+    - [Acos](https://github.com/serkanalgur/phpfuncs/wiki/Math-Acos)
