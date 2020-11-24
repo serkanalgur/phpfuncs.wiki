@@ -19,8 +19,8 @@ import (
 )
 
 func main() {
-	fmt.Println(phpfuncs.Acosh(-1))
+	fmt.Println(phpfuncs.Acosh(1))
 }
 
-// Expected Result is '3.141592653589793'
+// Expected Result is '0'
 ```
