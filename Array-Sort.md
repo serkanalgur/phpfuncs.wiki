@@ -35,4 +35,4 @@ func main() {
 
 // [1 4 5 7 8 9 12 19 20 24 36 40] [Agosding Amdon Aplerton Glia Neata Norough Sistin Xine Zhestin Zhopus]
 ```
-[Go Playground](https://play.golang.org/p/FYfBW2zKsf9)
+:arrow_forward: [Go Playground](https://play.golang.org/p/FYfBW2zKsf9)
