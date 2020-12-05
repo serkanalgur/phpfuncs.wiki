@@ -3,3 +3,5 @@
     - [Abs](https://github.com/serkanalgur/phpfuncs/wiki/Math-Abs)
     - [Acos](https://github.com/serkanalgur/phpfuncs/wiki/Math-Acos)
     - [Acosh](https://github.com/serkanalgur/phpfuncs/wiki/Math-Acosh)
+  - **Arrays**
+    - [Sort](https://github.com/serkanalgur/phpfuncs/wiki/Array-Sort)
