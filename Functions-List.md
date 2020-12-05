@@ -24,7 +24,7 @@
 * func Sha1File(v string) string
 * func ShellExec(of string)
 * func Sleep(t int64)
-* func [func Sort(v interface{}, flag string) bool](https://github.com/serkanalgur/phpfuncs/wiki/Array-Sort)
+* [func Sort(v interface{}, flag string) bool](https://github.com/serkanalgur/phpfuncs/wiki/Array-Sort)
 * func Time() int64
 * func USleep(t int64)
 * func ArrayChunk(v ArraySlice, size int) ArraySlice
